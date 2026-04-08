@@ -1,2 +1,7 @@
 # Ignore macOS files
 .DS_Store
+
+# Ignore local SSH keys used for pushing
+id_ed25519_yoycol
+id_ed25519_yoycol.pub
+known_hosts
